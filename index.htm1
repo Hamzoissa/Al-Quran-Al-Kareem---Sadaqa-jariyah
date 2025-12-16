@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Quran App</title>
+</head>
+<body>
+<h1>Qur’an Reading App</h1>
+<button onclick="load()">Load Surahs</button>
+<ul id="list"></ul>
+<script src="script.js"></script>
+</body>
+</html>
