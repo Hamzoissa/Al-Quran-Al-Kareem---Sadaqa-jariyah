@@ -1,6 +1,7 @@
 async function load(){
 try{
 let r=await fetch("https://api.alquran.cloud/v1/surah");
+if(!r.ok)throw new Error("HTTP error! status: "+r.status);
 let j=await r.json();
 let l=document.getElementById("list");
 l.innerHTML="";
